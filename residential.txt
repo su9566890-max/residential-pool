@@ -1,6 +1,1 @@
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.222.237:443?#DE-Tempest%20Hosting%2C%20L-276ms%23%F0%9F%87%AC%F0%9F%87%A7_%E8%8B%B1%E5%9B%BD%20%282%29
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.116.72:443?#DE-Tempest%20Hosting%2C%20L-281ms%23%F0%9F%87%AC%F0%9F%87%A7_%E8%8B%B1%E5%9B%BD
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com#DE-Only%20Servers-357ms%23%F0%9F%AA%942%40oneclickvpnkeys
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443?sni=cache.oneokser.com#DE-Only%20Servers-380ms%23%F0%9F%AA%947%40oneclickvpnkeys
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#DE-Only%20Servers-393ms%23%F0%9F%AA%943%40oneclickvpnkeys
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?sni=proxy.oneokser.com#DE-Only%20Servers-403ms%23%F0%9F%AA%945%40oneclickvpnkeys
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.241.13.130:443#DE-Tempest%20Hosting%2C%20L-1390ms%23%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1622...
